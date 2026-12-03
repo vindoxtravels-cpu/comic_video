@@ -1,0 +1,450 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audio": "Your_Grand_Design.mp3",
+  "duration": 180.689,
+  "scenes": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 9.82,
+      "duration": 9.82,
+      "spoken_text": "Guten Tag, friends! Let us plan your grand design! Germany is waiting for you! Now it is your time!",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Canal-side street, morning",
+      "characters": [
+        "Lead"
+      ],
+      "card": {
+        "title": "Your grand design",
+        "line": "Study in Germany: the plan"
+      },
+      "expression": "happy",
+      "camera": "push-in"
+    },
+    {
+      "id": 2,
+      "start": 9.82,
+      "end": 17.9,
+      "duration": 8.08,
+      "spoken_text": "Public universities are completely free! Or low in fee! Let us find the perfect path with me!",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Canal-side street, morning",
+      "characters": [
+        "Lead",
+        "Friend"
+      ],
+      "card": {
+        "title": "Public universities",
+        "line": "Tuition-free or low fees*"
+      },
+      "expression": "happy",
+      "camera": "breathing"
+    },
+    {
+      "id": 3,
+      "start": 17.9,
+      "end": 24.88,
+      "duration": 6.98,
+      "spoken_text": "First you need to find a course that's right for you On DAAD's website search and find out what to do",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Friend's bedroom desk with laptop",
+      "characters": [
+        "Lead",
+        "Friend"
+      ],
+      "card": {
+        "title": "Step 1: Find a course",
+        "line": "Search the DAAD database"
+      },
+      "expression": "thinking",
+      "camera": "push-in"
+    },
+    {
+      "id": 4,
+      "start": 24.88,
+      "end": 32.9,
+      "duration": 8.02,
+      "spoken_text": "Next is language proof, either German or English too Meet the requirements and prepare to make your move",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Language school classroom",
+      "characters": [
+        "Lead",
+        "Friend"
+      ],
+      "card": {
+        "title": "Step 2: Language proof",
+        "line": "German or English"
+      },
+      "expression": "neutral",
+      "camera": "pan"
+    },
+    {
+      "id": 5,
+      "start": 32.9,
+      "end": 41.0,
+      "duration": 8.1,
+      "spoken_text": "Collect your documents and your transcripts in a row Get ready for the application, let the process flow",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Desk with document folders",
+      "characters": [
+        "Lead",
+        "Friend"
+      ],
+      "card": {
+        "title": "Step 3: Documents",
+        "line": "Transcripts, CV, certificates"
+      },
+      "expression": "thinking",
+      "camera": "breathing"
+    },
+    {
+      "id": 6,
+      "start": 41.0,
+      "end": 49.54,
+      "duration": 8.54,
+      "spoken_text": "You can do it step by step and make your dream come true Let me guide you through the process, here is what we do",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Desk with document folders",
+      "characters": [
+        "Lead",
+        "Friend"
+      ],
+      "card": {
+        "title": "Step by step",
+        "line": "Your dream, one task at a time"
+      },
+      "expression": "happy",
+      "camera": "punch"
+    },
+    {
+      "id": 7,
+      "start": 49.54,
+      "end": 57.1,
+      "duration": 7.56,
+      "spoken_text": "Study in Germany is the smart way to go Public universities where your future starts to grow",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "University courtyard, sunny",
+      "characters": [
+        "Lead",
+        "Friend",
+        "Crowd"
+      ],
+      "card": {
+        "title": "Study in Germany",
+        "line": "The smart way to go"
+      },
+      "expression": "happy",
+      "camera": "pan"
+    },
+    {
+      "id": 8,
+      "start": 57.1,
+      "end": 65.08,
+      "duration": 7.98,
+      "spoken_text": "Free education and a chance to shine so bright Take this journey with me, and step into the light",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "University courtyard, sunny",
+      "characters": [
+        "Lead",
+        "Friend",
+        "Crowd"
+      ],
+      "card": {
+        "title": "Free education",
+        "line": "A chance to shine"
+      },
+      "expression": "happy",
+      "camera": "push-in"
+    },
+    {
+      "id": 9,
+      "start": 65.08,
+      "end": 74.22,
+      "duration": 9.14,
+      "spoken_text": "Study in Germany, it'll heal your soul Remake your heart is all across, so we'll do what's to grow",
+      "speaker": "Narrator",
+      "unclear_lyrics": true,
+      "setting": "University courtyard, golden hour",
+      "characters": [
+        "Lead",
+        "Friend",
+        "Crowd"
+      ],
+      "card": {
+        "title": "Study in Germany",
+        "line": "Your future starts here"
+      },
+      "expression": "happy",
+      "camera": "breathing"
+    },
+    {
+      "id": 10,
+      "start": 74.22,
+      "end": 81.16,
+      "duration": 6.94,
+      "spoken_text": "Public university, where these are stars to grow",
+      "speaker": "Narrator",
+      "unclear_lyrics": true,
+      "setting": "University courtyard, golden hour",
+      "characters": [
+        "Lead",
+        "Friend"
+      ],
+      "card": {
+        "title": "Public universities",
+        "line": "Where futures grow"
+      },
+      "expression": "happy",
+      "camera": "punch"
+    },
+    {
+      "id": 11,
+      "start": 81.16,
+      "end": 88.8,
+      "duration": 7.64,
+      "spoken_text": "Apply via uni-assist, or directly to the school Follow every guideline and keep your focus cool",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Laptop screen close-up beside Friend",
+      "characters": [
+        "Lead",
+        "Friend"
+      ],
+      "card": {
+        "title": "Step 4: Apply",
+        "line": "uni-assist or directly"
+      },
+      "expression": "thinking",
+      "camera": "push-in"
+    },
+    {
+      "id": 12,
+      "start": 88.8,
+      "end": 96.66,
+      "duration": 7.86,
+      "spoken_text": "Then comes the blocked account for your financial proof Get the money ready and you will never miss a move",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Bank counter",
+      "characters": [
+        "Lead",
+        "Friend",
+        "Elder"
+      ],
+      "card": {
+        "title": "Step 5: Blocked account",
+        "line": "Proof of finances"
+      },
+      "expression": "neutral",
+      "camera": "pan"
+    },
+    {
+      "id": 13,
+      "start": 96.66,
+      "end": 104.82,
+      "duration": 8.16,
+      "spoken_text": "The student visa is the final golden key Gather your documents and apply and soon you will be free",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Visa office counter",
+      "characters": [
+        "Lead",
+        "Friend",
+        "Elder"
+      ],
+      "card": {
+        "title": "Step 6: Student visa",
+        "line": "The final golden key"
+      },
+      "expression": "happy",
+      "camera": "push-in"
+    },
+    {
+      "id": 14,
+      "start": 104.82,
+      "end": 113.28,
+      "duration": 8.46,
+      "spoken_text": "To walk the historic streets and learn so many things Let us see the incredible future that this journey brings",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Historic old-town square",
+      "characters": [
+        "Lead",
+        "Friend"
+      ],
+      "card": {
+        "title": "Your new home",
+        "line": "Walk, learn, explore"
+      },
+      "expression": "happy",
+      "camera": "pan"
+    },
+    {
+      "id": 15,
+      "start": 113.28,
+      "end": 121.62,
+      "duration": 8.34,
+      "spoken_text": "",
+      "speaker": null,
+      "unclear_lyrics": false,
+      "setting": "Montage: train through countryside",
+      "characters": [
+        "Friend"
+      ],
+      "card": null,
+      "expression": "happy",
+      "camera": "pan"
+    },
+    {
+      "id": 16,
+      "start": 121.62,
+      "end": 129.62,
+      "duration": 8.0,
+      "spoken_text": "",
+      "speaker": null,
+      "unclear_lyrics": false,
+      "setting": "Montage: airport arrivals hall",
+      "characters": [
+        "Friend",
+        "Lead"
+      ],
+      "card": null,
+      "expression": "happy",
+      "camera": "breathing"
+    },
+    {
+      "id": 17,
+      "start": 129.62,
+      "end": 137.1,
+      "duration": 7.48,
+      "spoken_text": "Studying in Germany is the smart way to go Public universities where your future starts to grow",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Night market with lantern strings",
+      "characters": [
+        "Lead",
+        "Friend",
+        "Crowd"
+      ],
+      "card": {
+        "title": "Study in Germany",
+        "line": "The smart way to go"
+      },
+      "expression": "happy",
+      "camera": "pan"
+    },
+    {
+      "id": 18,
+      "start": 137.1,
+      "end": 145.22,
+      "duration": 8.12,
+      "spoken_text": "Free education and a chance to shine so bright Take this journey with me, and step into the light",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Night market with lantern strings",
+      "characters": [
+        "Lead",
+        "Friend",
+        "Crowd"
+      ],
+      "card": {
+        "title": "Free education",
+        "line": "A chance to shine"
+      },
+      "expression": "happy",
+      "camera": "punch"
+    },
+    {
+      "id": 19,
+      "start": 145.22,
+      "end": 153.36,
+      "duration": 8.14,
+      "spoken_text": "Study in Germany is the smart way to go Public universities, where your future starts to grow",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Night market with lantern strings",
+      "characters": [
+        "Lead",
+        "Friend",
+        "Crowd"
+      ],
+      "card": {
+        "title": "Study in Germany",
+        "line": "Your future starts here"
+      },
+      "expression": "happy",
+      "camera": "breathing"
+    },
+    {
+      "id": 20,
+      "start": 153.36,
+      "end": 164.84,
+      "duration": 11.48,
+      "spoken_text": "And close into a meeting, so I'm not going with you And that's the whole process laid out just for you",
+      "speaker": "Narrator",
+      "unclear_lyrics": true,
+      "setting": "Rooftop at dusk, checklist board",
+      "characters": [
+        "Lead",
+        "Friend"
+      ],
+      "card": {
+        "title": "The whole process",
+        "line": "Course · Language · Apply · Money · Visa"
+      },
+      "expression": "thinking",
+      "camera": "pan"
+    },
+    {
+      "id": 21,
+      "start": 164.84,
+      "end": 173.26,
+      "duration": 8.42,
+      "spoken_text": "Germany is calling and your dreams are coming true Good luck on your journey, and let me know how you do",
+      "speaker": "Narrator",
+      "unclear_lyrics": false,
+      "setting": "Rooftop at dusk",
+      "characters": [
+        "Lead",
+        "Friend"
+      ],
+      "card": {
+        "title": "Germany is calling",
+        "line": "Good luck!"
+      },
+      "expression": "happy",
+      "camera": "push-in"
+    },
+    {
+      "id": 22,
+      "start": 173.26,
+      "end": 180.689,
+      "duration": 7.429,
+      "spoken_text": "See you in Germany, choose, and I'll be there too",
+      "speaker": "Narrator",
+      "unclear_lyrics": true,
+      "setting": "Airport arrivals hall, waving",
+      "characters": [
+        "Lead",
+        "Friend",
+        "Crowd"
+      ],
+      "card": {
+        "title": "See you in Germany!",
+        "line": ""
+      },
+      "expression": "happy",
+      "camera": "punch"
+    }
+  ]
+}

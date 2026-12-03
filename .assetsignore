@@ -14,3 +14,13 @@ node_modules
 .DS_Store
 Screenshot*
 worker.js
+src
+public
+input
+characters
+backgrounds
+scenes
+output
+scripts
+remotion.config.ts
+tsconfig.json

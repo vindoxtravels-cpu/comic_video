@@ -1,0 +1,125 @@
+{
+  "id": "otto",
+  "name": "Otto",
+  "role": "Elder (bank officer, visa officer)",
+  "canvas": [
+    600,
+    1000
+  ],
+  "groundY": 960,
+  "heightPx": 700,
+  "layers": [
+    {
+      "name": "shadow",
+      "group": "body",
+      "file": "shadow.svg"
+    },
+    {
+      "name": "body",
+      "group": "body",
+      "file": "body.svg"
+    },
+    {
+      "name": "head",
+      "group": "head",
+      "file": "head.svg"
+    },
+    {
+      "name": "expression",
+      "group": "head",
+      "file": "expressions/<expression>.svg"
+    },
+    {
+      "name": "mouth",
+      "group": "head",
+      "file": "mouths/<mouth>.svg"
+    },
+    {
+      "name": "hair",
+      "group": "head",
+      "file": "hair.svg"
+    },
+    {
+      "name": "accessory-body",
+      "group": "body",
+      "file": "accessory-body.svg"
+    },
+    {
+      "name": "arm-left",
+      "group": "arm-left",
+      "file": "arm-left.svg"
+    },
+    {
+      "name": "arm-right",
+      "group": "arm-right",
+      "file": "arm-right.svg"
+    }
+  ],
+  "pivots": {
+    "head": [
+      300,
+      484.0
+    ],
+    "arm-left": [
+      213.4,
+      514.8
+    ],
+    "arm-right": [
+      386.6,
+      514.8
+    ],
+    "body": [
+      300,
+      960
+    ]
+  },
+  "hands": {
+    "left": [
+      177.3,
+      743.0
+    ],
+    "right": [
+      422.7,
+      743.0
+    ]
+  },
+  "armRestAngleDeg": 9,
+  "mouthCenter": [
+    300,
+    416.8
+  ],
+  "eyes": {
+    "left": [
+      257.4,
+      372.0
+    ],
+    "right": [
+      342.6,
+      372.0
+    ],
+    "rx": 19.1,
+    "ry": 24.3
+  },
+  "skin": "#F0C8A8",
+  "expressions": [
+    "neutral",
+    "happy",
+    "confused",
+    "thinking",
+    "shouting",
+    "disagreeing"
+  ],
+  "mouths": {
+    "rest": "M, B, P and silence",
+    "smile": "closed smile, resting happy",
+    "ee": "E, I, S, T, D, N, K, G, Y",
+    "aa": "A, H, loud or sung vowels",
+    "oo": "O, U, W, Q",
+    "ff": "F, V"
+  },
+  "default": {
+    "expression": "neutral",
+    "mouth": "rest"
+  },
+  "notes": "All files share this canvas, so stack them in 'layers' order. Rotate a group around its pivot: head group (hair-back, head, expression, mouth, hair, accessory-head) around pivots.head; each arm around its shoulder pivot."
+}

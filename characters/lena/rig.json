@@ -1,0 +1,130 @@
+{
+  "id": "lena",
+  "name": "Lena",
+  "role": "Crowd: tall student",
+  "canvas": [
+    600,
+    1000
+  ],
+  "groundY": 960,
+  "heightPx": 860,
+  "layers": [
+    {
+      "name": "shadow",
+      "group": "body",
+      "file": "shadow.svg"
+    },
+    {
+      "name": "hair-back",
+      "group": "head",
+      "file": "hair-back.svg"
+    },
+    {
+      "name": "body",
+      "group": "body",
+      "file": "body.svg"
+    },
+    {
+      "name": "head",
+      "group": "head",
+      "file": "head.svg"
+    },
+    {
+      "name": "expression",
+      "group": "head",
+      "file": "expressions/<expression>.svg"
+    },
+    {
+      "name": "mouth",
+      "group": "head",
+      "file": "mouths/<mouth>.svg"
+    },
+    {
+      "name": "hair",
+      "group": "head",
+      "file": "hair.svg"
+    },
+    {
+      "name": "accessory-body",
+      "group": "body",
+      "file": "accessory-body.svg"
+    },
+    {
+      "name": "arm-left",
+      "group": "arm-left",
+      "file": "arm-left.svg"
+    },
+    {
+      "name": "arm-right",
+      "group": "arm-right",
+      "file": "arm-right.svg"
+    }
+  ],
+  "pivots": {
+    "head": [
+      300,
+      349.4
+    ],
+    "arm-left": [
+      226.7,
+      379.9
+    ],
+    "arm-right": [
+      373.4,
+      379.9
+    ],
+    "body": [
+      300,
+      960
+    ]
+  },
+  "hands": {
+    "left": [
+      179.6,
+      677.2
+    ],
+    "right": [
+      420.4,
+      677.2
+    ]
+  },
+  "armRestAngleDeg": 9,
+  "mouthCenter": [
+    300,
+    294.5
+  ],
+  "eyes": {
+    "left": [
+      254.1,
+      224.7
+    ],
+    "right": [
+      345.9,
+      224.7
+    ],
+    "rx": 21.3,
+    "ry": 27.1
+  },
+  "skin": "#F5D3B8",
+  "expressions": [
+    "neutral",
+    "happy",
+    "confused",
+    "thinking",
+    "shouting",
+    "disagreeing"
+  ],
+  "mouths": {
+    "rest": "M, B, P and silence",
+    "smile": "closed smile, resting happy",
+    "ee": "E, I, S, T, D, N, K, G, Y",
+    "aa": "A, H, loud or sung vowels",
+    "oo": "O, U, W, Q",
+    "ff": "F, V"
+  },
+  "default": {
+    "expression": "neutral",
+    "mouth": "rest"
+  },
+  "notes": "All files share this canvas, so stack them in 'layers' order. Rotate a group around its pivot: head group (hair-back, head, expression, mouth, hair, accessory-head) around pivots.head; each arm around its shoulder pivot."
+}

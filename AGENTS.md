@@ -29,6 +29,7 @@ Run all tests after any change; they must all pass. There is no build step and n
 | Voice and helper bridge | `voice.js`, `helper.js`, `bridge/server.py`, `bridge/start.sh` |
 | Cloudflare | `worker.js`, `wrangler.jsonc`, `.assetsignore`, `_headers` |
 | Tests | `tests/` |
+| Music video (Remotion) | `src/`, `scenes/`, `characters/`, `backgrounds/`, `scripts/`, `remotion.config.ts`; see the README section |
 
 ## Rules you must follow
 1. **Never route Claude.ai credentials through a web page.** Anthropic forbids third-party Claude.ai login. "Sign in with Claude" means driving the user's own Claude Code through the helper. Hosted options are an API key or Sign in with OpenRouter.
@@ -58,4 +59,5 @@ Run all tests after any change; they must all pass. There is no build step and n
 ## Current state (2026-12-01)
 - HEAD is the docs commit after `c0a44a2`; all tests pass.
 - Not built: balance-scale picture, bottom step tracker, "DAY" tag and brand badge as a setting in the explainer layout; the story plan's graphic/sound/presenter fields are guidance, not drawn one-to-one.
+- 2026-12-03: the Study in Germany Remotion video is built and rendered (`output/final.mp4`). Never modify `input/` or `reference/`; `reference/frames/` stays local. The package has no `"type": "module"` (it breaks the CommonJS tests).
 - Open question for the user: pushing to GitHub `main` and redeploying to Cloudflare are done only when they ask.

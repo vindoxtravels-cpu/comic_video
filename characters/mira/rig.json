@@ -1,0 +1,130 @@
+{
+  "id": "mira",
+  "name": "Mira",
+  "role": "Friend (the student going to Germany)",
+  "canvas": [
+    600,
+    1000
+  ],
+  "groundY": 960,
+  "heightPx": 690,
+  "layers": [
+    {
+      "name": "shadow",
+      "group": "body",
+      "file": "shadow.svg"
+    },
+    {
+      "name": "hair-back",
+      "group": "head",
+      "file": "hair-back.svg"
+    },
+    {
+      "name": "body",
+      "group": "body",
+      "file": "body.svg"
+    },
+    {
+      "name": "head",
+      "group": "head",
+      "file": "head.svg"
+    },
+    {
+      "name": "expression",
+      "group": "head",
+      "file": "expressions/<expression>.svg"
+    },
+    {
+      "name": "mouth",
+      "group": "head",
+      "file": "mouths/<mouth>.svg"
+    },
+    {
+      "name": "hair",
+      "group": "head",
+      "file": "hair.svg"
+    },
+    {
+      "name": "accessory-body",
+      "group": "body",
+      "file": "accessory-body.svg"
+    },
+    {
+      "name": "arm-left",
+      "group": "arm-left",
+      "file": "arm-left.svg"
+    },
+    {
+      "name": "arm-right",
+      "group": "arm-right",
+      "file": "arm-right.svg"
+    }
+  ],
+  "pivots": {
+    "head": [
+      300,
+      511.5
+    ],
+    "arm-left": [
+      227.3,
+      540.0
+    ],
+    "arm-right": [
+      372.6,
+      540.0
+    ],
+    "body": [
+      300,
+      960
+    ]
+  },
+  "hands": {
+    "left": [
+      190.7,
+      771.7
+    ],
+    "right": [
+      409.3,
+      771.7
+    ]
+  },
+  "armRestAngleDeg": 9,
+  "mouthCenter": [
+    300,
+    458.4
+  ],
+  "eyes": {
+    "left": [
+      251.7,
+      390.8
+    ],
+    "right": [
+      348.3,
+      390.8
+    ],
+    "rx": 20.6,
+    "ry": 26.2
+  },
+  "skin": "#8D5A3B",
+  "expressions": [
+    "neutral",
+    "happy",
+    "confused",
+    "thinking",
+    "shouting",
+    "disagreeing"
+  ],
+  "mouths": {
+    "rest": "M, B, P and silence",
+    "smile": "closed smile, resting happy",
+    "ee": "E, I, S, T, D, N, K, G, Y",
+    "aa": "A, H, loud or sung vowels",
+    "oo": "O, U, W, Q",
+    "ff": "F, V"
+  },
+  "default": {
+    "expression": "happy",
+    "mouth": "smile"
+  },
+  "notes": "All files share this canvas, so stack them in 'layers' order. Rotate a group around its pivot: head group (hair-back, head, expression, mouth, hair, accessory-head) around pivots.head; each arm around its shoulder pivot."
+}

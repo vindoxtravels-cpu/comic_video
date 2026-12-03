@@ -1,0 +1,295 @@
+{
+  "source": "Your_Grand_Design.mp3",
+  "method": "Single sung vocal throughout; no second voice or dialogue exchange heard in the transcript. Not checked by automatic speaker diarization.",
+  "speakers": [
+    {
+      "id": "Narrator",
+      "description": "Lead vocalist (the only voice)",
+      "lines": [
+        {
+          "segment": 1,
+          "start": 1.7,
+          "end": 5.12,
+          "text": "Guten Tag, friends! Let us plan your grand design!",
+          "unclear": false
+        },
+        {
+          "segment": 2,
+          "start": 5.78,
+          "end": 9.14,
+          "text": "Germany is waiting for you! Now it is your time!",
+          "unclear": false
+        },
+        {
+          "segment": 3,
+          "start": 9.82,
+          "end": 13.6,
+          "text": "Public universities are completely free! Or low in fee!",
+          "unclear": false
+        },
+        {
+          "segment": 4,
+          "start": 13.92,
+          "end": 16.12,
+          "text": "Let us find the perfect path with me!",
+          "unclear": false
+        },
+        {
+          "segment": 5,
+          "start": 17.9,
+          "end": 21.08,
+          "text": "First you need to find a course that's right for you",
+          "unclear": false
+        },
+        {
+          "segment": 6,
+          "start": 21.08,
+          "end": 24.88,
+          "text": "On DAAD's website search and find out what to do",
+          "unclear": false
+        },
+        {
+          "segment": 7,
+          "start": 24.88,
+          "end": 29.02,
+          "text": "Next is language proof, either German or English too",
+          "unclear": false
+        },
+        {
+          "segment": 8,
+          "start": 29.02,
+          "end": 32.9,
+          "text": "Meet the requirements and prepare to make your move",
+          "unclear": false
+        },
+        {
+          "segment": 9,
+          "start": 32.9,
+          "end": 37.08,
+          "text": "Collect your documents and your transcripts in a row",
+          "unclear": false
+        },
+        {
+          "segment": 10,
+          "start": 37.08,
+          "end": 41.0,
+          "text": "Get ready for the application, let the process flow",
+          "unclear": false
+        },
+        {
+          "segment": 11,
+          "start": 41.0,
+          "end": 44.76,
+          "text": "You can do it step by step and make your dream come true",
+          "unclear": false
+        },
+        {
+          "segment": 12,
+          "start": 44.76,
+          "end": 48.86,
+          "text": "Let me guide you through the process, here is what we do",
+          "unclear": false
+        },
+        {
+          "segment": 13,
+          "start": 49.54,
+          "end": 52.92,
+          "text": "Study in Germany is the smart way to go",
+          "unclear": false
+        },
+        {
+          "segment": 14,
+          "start": 52.92,
+          "end": 57.1,
+          "text": "Public universities where your future starts to grow",
+          "unclear": false
+        },
+        {
+          "segment": 15,
+          "start": 57.1,
+          "end": 61.08,
+          "text": "Free education and a chance to shine so bright",
+          "unclear": false
+        },
+        {
+          "segment": 16,
+          "start": 61.08,
+          "end": 65.08,
+          "text": "Take this journey with me, and step into the light",
+          "unclear": false
+        },
+        {
+          "segment": 17,
+          "start": 65.08,
+          "end": 68.92,
+          "text": "Study in Germany, it'll heal your soul",
+          "unclear": true
+        },
+        {
+          "segment": 18,
+          "start": 68.92,
+          "end": 73.26,
+          "text": "Remake your heart is all across, so we'll do what's to grow",
+          "unclear": true
+        },
+        {
+          "segment": 19,
+          "start": 74.22,
+          "end": 77.86,
+          "text": "Public university, where these are stars to grow",
+          "unclear": true
+        },
+        {
+          "segment": 20,
+          "start": 81.16,
+          "end": 85.02,
+          "text": "Apply via uni-assist, or directly to the school",
+          "unclear": false
+        },
+        {
+          "segment": 21,
+          "start": 85.02,
+          "end": 88.8,
+          "text": "Follow every guideline and keep your focus cool",
+          "unclear": false
+        },
+        {
+          "segment": 22,
+          "start": 88.8,
+          "end": 92.84,
+          "text": "Then comes the blocked account for your financial proof",
+          "unclear": false
+        },
+        {
+          "segment": 23,
+          "start": 92.84,
+          "end": 96.66,
+          "text": "Get the money ready and you will never miss a move",
+          "unclear": false
+        },
+        {
+          "segment": 24,
+          "start": 96.66,
+          "end": 100.78,
+          "text": "The student visa is the final golden key",
+          "unclear": false
+        },
+        {
+          "segment": 25,
+          "start": 100.78,
+          "end": 104.82,
+          "text": "Gather your documents and apply and soon you will be free",
+          "unclear": false
+        },
+        {
+          "segment": 26,
+          "start": 104.82,
+          "end": 108.62,
+          "text": "To walk the historic streets and learn so many things",
+          "unclear": false
+        },
+        {
+          "segment": 27,
+          "start": 108.62,
+          "end": 113.28,
+          "text": "Let us see the incredible future that this journey brings",
+          "unclear": false
+        },
+        {
+          "segment": 28,
+          "start": 129.62,
+          "end": 132.98,
+          "text": "Studying in Germany is the smart way to go",
+          "unclear": false
+        },
+        {
+          "segment": 29,
+          "start": 132.98,
+          "end": 137.1,
+          "text": "Public universities where your future starts to grow",
+          "unclear": false
+        },
+        {
+          "segment": 30,
+          "start": 137.1,
+          "end": 141.08,
+          "text": "Free education and a chance to shine so bright",
+          "unclear": false
+        },
+        {
+          "segment": 31,
+          "start": 141.08,
+          "end": 145.22,
+          "text": "Take this journey with me, and step into the light",
+          "unclear": false
+        },
+        {
+          "segment": 32,
+          "start": 145.22,
+          "end": 148.76,
+          "text": "Study in Germany is the smart way to go",
+          "unclear": false
+        },
+        {
+          "segment": 33,
+          "start": 148.76,
+          "end": 153.36,
+          "text": "Public universities, where your future starts to grow",
+          "unclear": false
+        },
+        {
+          "segment": 34,
+          "start": 153.36,
+          "end": 158.08,
+          "text": "And close into a meeting, so I'm not going with you",
+          "unclear": true
+        },
+        {
+          "segment": 35,
+          "start": 158.08,
+          "end": 164.84,
+          "text": "And that's the whole process laid out just for you",
+          "unclear": false
+        },
+        {
+          "segment": 36,
+          "start": 164.84,
+          "end": 169.02,
+          "text": "Germany is calling and your dreams are coming true",
+          "unclear": false
+        },
+        {
+          "segment": 37,
+          "start": 169.6,
+          "end": 173.26,
+          "text": "Good luck on your journey, and let me know how you do",
+          "unclear": false
+        },
+        {
+          "segment": 38,
+          "start": 173.26,
+          "end": 176.78,
+          "text": "See you in Germany, choose, and I'll be there too",
+          "unclear": true
+        }
+      ]
+    }
+  ],
+  "non_vocal": [
+    {
+      "start": 0.0,
+      "end": 1.7,
+      "label": "intro"
+    },
+    {
+      "start": 113.28,
+      "end": 129.62,
+      "label": "instrumental break"
+    },
+    {
+      "start": 176.78,
+      "end": 180.689,
+      "label": "outro"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "tomas",
+  "name": "Tomas",
+  "role": "Crowd: student",
+  "canvas": [
+    600,
+    1000
+  ],
+  "groundY": 960,
+  "heightPx": 790,
+  "layers": [
+    {
+      "name": "shadow",
+      "group": "body",
+      "file": "shadow.svg"
+    },
+    {
+      "name": "body",
+      "group": "body",
+      "file": "body.svg"
+    },
+    {
+      "name": "head",
+      "group": "head",
+      "file": "head.svg"
+    },
+    {
+      "name": "expression",
+      "group": "head",
+      "file": "expressions/<expression>.svg"
+    },
+    {
+      "name": "mouth",
+      "group": "head",
+      "file": "mouths/<mouth>.svg"
+    },
+    {
+      "name": "hair",
+      "group": "head",
+      "file": "hair.svg"
+    },
+    {
+      "name": "accessory-body",
+      "group": "body",
+      "file": "accessory-body.svg"
+    },
+    {
+      "name": "arm-left",
+      "group": "arm-left",
+      "file": "arm-left.svg"
+    },
+    {
+      "name": "arm-right",
+      "group": "arm-right",
+      "file": "arm-right.svg"
+    }
+  ],
+  "pivots": {
+    "head": [
+      300,
+      407.0
+    ],
+    "arm-left": [
+      183.0,
+      443.8
+    ],
+    "arm-right": [
+      417.0,
+      443.8
+    ],
+    "body": [
+      300,
+      960
+    ]
+  },
+  "hands": {
+    "left": [
+      142.2,
+      701.3
+    ],
+    "right": [
+      457.8,
+      701.3
+    ]
+  },
+  "armRestAngleDeg": 9,
+  "mouthCenter": [
+    300,
+    340.6
+  ],
+  "eyes": {
+    "left": [
+      245.5,
+      288.5
+    ],
+    "right": [
+      354.5,
+      288.5
+    ],
+    "rx": 20.2,
+    "ry": 25.7
+  },
+  "skin": "#E2B48F",
+  "expressions": [
+    "neutral",
+    "happy",
+    "confused",
+    "thinking",
+    "shouting",
+    "disagreeing"
+  ],
+  "mouths": {
+    "rest": "M, B, P and silence",
+    "smile": "closed smile, resting happy",
+    "ee": "E, I, S, T, D, N, K, G, Y",
+    "aa": "A, H, loud or sung vowels",
+    "oo": "O, U, W, Q",
+    "ff": "F, V"
+  },
+  "default": {
+    "expression": "happy",
+    "mouth": "smile"
+  },
+  "notes": "All files share this canvas, so stack them in 'layers' order. Rotate a group around its pivot: head group (hair-back, head, expression, mouth, hair, accessory-head) around pivots.head; each arm around its shoulder pivot."
+}

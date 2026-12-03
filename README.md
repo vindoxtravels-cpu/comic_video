@@ -316,6 +316,20 @@ There is nothing to set up for posting: no R2 bucket and no keys. Posting is sep
 
 A reference video is turned into a script of its lines, not a summary. For a video file with no helper, Studio listens to the speech in the browser first (the same model as auto captions). In the Cartoon humour format the prompt asks for the jokes beat by beat, with the setup as the hook and the punchline last. Run `node tests/reference_script.test.js`.
 
+## Study in Germany music video (Remotion)
+A separate Remotion + React + TypeScript project in the same folder renders an original 1920x1080, 30 fps explainer music video for the song "Your Grand Design".
+- `scenes/`: Whisper transcript with word timings, the corrected transcript, `speakers.json` and the 22-scene plan `scenes.json`.
+- `characters/`: eight original layered SVG characters (bible, rig, 6 mouths, 6 expressions, reference sheet). `backgrounds/`: ten locations as far/mid/near layers.
+- `src/components/`: background, text card, speech bubble, location pin and overlays. `src/video/`: lip-sync timing, the rigged character, scene direction and the `StudyInGermany` composition.
+- `scripts/`: the Python generators and the transcription script. `reference/style-guide.md`: the style rules (the reference stills stay local and are git-ignored).
+- `output/final.mp4`: the finished video with the song (AAC 320k). `output/video-silent.mp4`: the silent render.
+
+```bash
+npm run preview   # Remotion Studio, pick StudyInGermany
+npm run render    # silent render
+```
+The video is 5421 frames (180.700 s); the song is 180.689 s, because a video holds whole frames.
+
 ## Files
 
 - `index.html`, `styles.css`: the interface

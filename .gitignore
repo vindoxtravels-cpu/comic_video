@@ -8,3 +8,11 @@ bridge/__pycache__/
 # local secrets
 bridge/.env
 bridge/.sites
+
+# Remotion renders: finished videos are kept, previews are not
+output/*
+!output/.gitkeep
+!output/*.mp4
+
+# stills from someone else's reference video: local only, never published
+reference/frames/

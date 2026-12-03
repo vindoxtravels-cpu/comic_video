@@ -1,0 +1,2520 @@
+{
+  "source": "Your_Grand_Design.mp3",
+  "model": "large-v3-turbo",
+  "language": "en",
+  "duration": 180.689,
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.7,
+      "end": 5.12,
+      "text": "Guten Tag, friends! Let us plan your grand design!",
+      "words": [
+        {
+          "word": "Guten",
+          "start": 1.7,
+          "end": 2.3,
+          "probability": 0.981
+        },
+        {
+          "word": "Tag,",
+          "start": 2.3,
+          "end": 2.74,
+          "probability": 0.757
+        },
+        {
+          "word": "friends!",
+          "start": 2.9,
+          "end": 3.06,
+          "probability": 0.963
+        },
+        {
+          "word": "Let",
+          "start": 3.3,
+          "end": 3.5,
+          "probability": 0.991
+        },
+        {
+          "word": "us",
+          "start": 3.5,
+          "end": 3.68,
+          "probability": 0.987
+        },
+        {
+          "word": "plan",
+          "start": 3.68,
+          "end": 3.98,
+          "probability": 0.997
+        },
+        {
+          "word": "your",
+          "start": 3.98,
+          "end": 4.2,
+          "probability": 0.985
+        },
+        {
+          "word": "grand",
+          "start": 4.2,
+          "end": 4.52,
+          "probability": 0.976
+        },
+        {
+          "word": "design!",
+          "start": 4.52,
+          "end": 5.12,
+          "probability": 0.999
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 2,
+      "start": 5.78,
+      "end": 9.14,
+      "text": "Germany is waiting for you! Now it is your time!",
+      "words": [
+        {
+          "word": "Germany",
+          "start": 5.78,
+          "end": 6.38,
+          "probability": 0.992
+        },
+        {
+          "word": "is",
+          "start": 6.38,
+          "end": 6.7,
+          "probability": 0.998
+        },
+        {
+          "word": "waiting",
+          "start": 6.7,
+          "end": 7.1,
+          "probability": 0.999
+        },
+        {
+          "word": "for",
+          "start": 7.1,
+          "end": 7.38,
+          "probability": 0.999
+        },
+        {
+          "word": "you!",
+          "start": 7.38,
+          "end": 7.6,
+          "probability": 0.999
+        },
+        {
+          "word": "Now",
+          "start": 7.84,
+          "end": 8.12,
+          "probability": 0.99
+        },
+        {
+          "word": "it",
+          "start": 8.12,
+          "end": 8.38,
+          "probability": 0.912
+        },
+        {
+          "word": "is",
+          "start": 8.38,
+          "end": 8.48,
+          "probability": 0.924
+        },
+        {
+          "word": "your",
+          "start": 8.48,
+          "end": 8.7,
+          "probability": 0.997
+        },
+        {
+          "word": "time!",
+          "start": 8.7,
+          "end": 9.14,
+          "probability": 1.0
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 3,
+      "start": 9.82,
+      "end": 13.6,
+      "text": "Public universities are completely free! Or low in fee!",
+      "words": [
+        {
+          "word": "Public",
+          "start": 9.82,
+          "end": 10.42,
+          "probability": 0.986
+        },
+        {
+          "word": "universities",
+          "start": 10.42,
+          "end": 11.02,
+          "probability": 0.935
+        },
+        {
+          "word": "are",
+          "start": 11.02,
+          "end": 11.46,
+          "probability": 0.995
+        },
+        {
+          "word": "completely",
+          "start": 11.46,
+          "end": 12.04,
+          "probability": 0.997
+        },
+        {
+          "word": "free!",
+          "start": 12.04,
+          "end": 12.42,
+          "probability": 0.998
+        },
+        {
+          "word": "Or",
+          "start": 12.68,
+          "end": 12.8,
+          "probability": 0.865
+        },
+        {
+          "word": "low",
+          "start": 12.8,
+          "end": 13.16,
+          "probability": 0.888
+        },
+        {
+          "word": "in",
+          "start": 13.16,
+          "end": 13.3,
+          "probability": 0.421
+        },
+        {
+          "word": "fee!",
+          "start": 13.3,
+          "end": 13.6,
+          "probability": 0.956
+        }
+      ],
+      "corrected": true,
+      "unclear": false
+    },
+    {
+      "id": 4,
+      "start": 13.92,
+      "end": 16.12,
+      "text": "Let us find the perfect path with me!",
+      "words": [
+        {
+          "word": "Let",
+          "start": 13.92,
+          "end": 14.18,
+          "probability": 0.994
+        },
+        {
+          "word": "us",
+          "start": 14.18,
+          "end": 14.34,
+          "probability": 0.984
+        },
+        {
+          "word": "find",
+          "start": 14.34,
+          "end": 14.54,
+          "probability": 0.991
+        },
+        {
+          "word": "the",
+          "start": 14.54,
+          "end": 14.72,
+          "probability": 0.983
+        },
+        {
+          "word": "perfect",
+          "start": 14.72,
+          "end": 15.14,
+          "probability": 0.996
+        },
+        {
+          "word": "path",
+          "start": 15.14,
+          "end": 15.56,
+          "probability": 0.99
+        },
+        {
+          "word": "with",
+          "start": 15.56,
+          "end": 15.82,
+          "probability": 0.993
+        },
+        {
+          "word": "me!",
+          "start": 15.82,
+          "end": 16.12,
+          "probability": 0.982
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 5,
+      "start": 17.9,
+      "end": 21.08,
+      "text": "First you need to find a course that's right for you",
+      "words": [
+        {
+          "word": "First",
+          "start": 17.9,
+          "end": 18.5,
+          "probability": 0.976
+        },
+        {
+          "word": "you",
+          "start": 18.5,
+          "end": 18.72,
+          "probability": 0.691
+        },
+        {
+          "word": "need",
+          "start": 18.72,
+          "end": 18.98,
+          "probability": 0.999
+        },
+        {
+          "word": "to",
+          "start": 18.98,
+          "end": 19.16,
+          "probability": 0.999
+        },
+        {
+          "word": "find",
+          "start": 19.16,
+          "end": 19.52,
+          "probability": 0.998
+        },
+        {
+          "word": "a",
+          "start": 19.52,
+          "end": 19.72,
+          "probability": 0.984
+        },
+        {
+          "word": "course",
+          "start": 19.72,
+          "end": 20.02,
+          "probability": 0.998
+        },
+        {
+          "word": "that's",
+          "start": 20.02,
+          "end": 20.28,
+          "probability": 0.986
+        },
+        {
+          "word": "right",
+          "start": 20.28,
+          "end": 20.46,
+          "probability": 0.999
+        },
+        {
+          "word": "for",
+          "start": 20.46,
+          "end": 20.7,
+          "probability": 0.999
+        },
+        {
+          "word": "you",
+          "start": 20.7,
+          "end": 21.08,
+          "probability": 0.999
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 6,
+      "start": 21.08,
+      "end": 24.88,
+      "text": "On DAAD's website search and find out what to do",
+      "words": [
+        {
+          "word": "On",
+          "start": 21.08,
+          "end": 22.22,
+          "probability": 0.755
+        },
+        {
+          "word": "DAAD's",
+          "start": 22.22,
+          "end": 22.58,
+          "probability": 0.824
+        },
+        {
+          "word": "website",
+          "start": 22.58,
+          "end": 22.94,
+          "probability": 0.972
+        },
+        {
+          "word": "search",
+          "start": 22.94,
+          "end": 23.2,
+          "probability": 0.627
+        },
+        {
+          "word": "and",
+          "start": 23.2,
+          "end": 23.48,
+          "probability": 0.986
+        },
+        {
+          "word": "find",
+          "start": 23.48,
+          "end": 23.76,
+          "probability": 0.999
+        },
+        {
+          "word": "out",
+          "start": 23.76,
+          "end": 24.04,
+          "probability": 0.997
+        },
+        {
+          "word": "what",
+          "start": 24.04,
+          "end": 24.22,
+          "probability": 0.999
+        },
+        {
+          "word": "to",
+          "start": 24.22,
+          "end": 24.46,
+          "probability": 0.998
+        },
+        {
+          "word": "do",
+          "start": 24.46,
+          "end": 24.88,
+          "probability": 1.0
+        }
+      ],
+      "corrected": true,
+      "unclear": false
+    },
+    {
+      "id": 7,
+      "start": 24.88,
+      "end": 29.02,
+      "text": "Next is language proof, either German or English too",
+      "words": [
+        {
+          "word": "Next",
+          "start": 24.88,
+          "end": 25.5,
+          "probability": 0.968
+        },
+        {
+          "word": "is",
+          "start": 25.5,
+          "end": 25.96,
+          "probability": 0.987
+        },
+        {
+          "word": "language",
+          "start": 25.96,
+          "end": 26.38,
+          "probability": 0.922
+        },
+        {
+          "word": "proof,",
+          "start": 26.38,
+          "end": 26.84,
+          "probability": 0.846
+        },
+        {
+          "word": "either",
+          "start": 27.04,
+          "end": 27.38,
+          "probability": 0.948
+        },
+        {
+          "word": "German",
+          "start": 27.38,
+          "end": 27.88,
+          "probability": 0.994
+        },
+        {
+          "word": "or",
+          "start": 27.88,
+          "end": 28.24,
+          "probability": 0.997
+        },
+        {
+          "word": "English",
+          "start": 28.24,
+          "end": 28.68,
+          "probability": 0.999
+        },
+        {
+          "word": "too",
+          "start": 28.68,
+          "end": 29.02,
+          "probability": 0.811
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 8,
+      "start": 29.02,
+      "end": 32.9,
+      "text": "Meet the requirements and prepare to make your move",
+      "words": [
+        {
+          "word": "Meet",
+          "start": 29.02,
+          "end": 29.48,
+          "probability": 0.811
+        },
+        {
+          "word": "the",
+          "start": 29.48,
+          "end": 29.7,
+          "probability": 0.989
+        },
+        {
+          "word": "requirements",
+          "start": 29.7,
+          "end": 30.6,
+          "probability": 0.995
+        },
+        {
+          "word": "and",
+          "start": 30.6,
+          "end": 30.98,
+          "probability": 0.905
+        },
+        {
+          "word": "prepare",
+          "start": 30.98,
+          "end": 31.36,
+          "probability": 0.997
+        },
+        {
+          "word": "to",
+          "start": 31.36,
+          "end": 31.74,
+          "probability": 0.986
+        },
+        {
+          "word": "make",
+          "start": 31.74,
+          "end": 32.06,
+          "probability": 0.995
+        },
+        {
+          "word": "your",
+          "start": 32.06,
+          "end": 32.38,
+          "probability": 0.992
+        },
+        {
+          "word": "move",
+          "start": 32.38,
+          "end": 32.9,
+          "probability": 0.997
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 9,
+      "start": 32.9,
+      "end": 37.08,
+      "text": "Collect your documents and your transcripts in a row",
+      "words": [
+        {
+          "word": "Collect",
+          "start": 32.9,
+          "end": 33.94,
+          "probability": 0.619
+        },
+        {
+          "word": "your",
+          "start": 33.94,
+          "end": 34.46,
+          "probability": 0.996
+        },
+        {
+          "word": "documents",
+          "start": 34.46,
+          "end": 35.16,
+          "probability": 0.996
+        },
+        {
+          "word": "and",
+          "start": 35.16,
+          "end": 35.52,
+          "probability": 0.97
+        },
+        {
+          "word": "your",
+          "start": 35.52,
+          "end": 35.72,
+          "probability": 0.984
+        },
+        {
+          "word": "transcripts",
+          "start": 35.72,
+          "end": 36.32,
+          "probability": 0.996
+        },
+        {
+          "word": "in",
+          "start": 36.32,
+          "end": 36.6,
+          "probability": 0.998
+        },
+        {
+          "word": "a",
+          "start": 36.6,
+          "end": 36.76,
+          "probability": 0.997
+        },
+        {
+          "word": "row",
+          "start": 36.76,
+          "end": 37.08,
+          "probability": 1.0
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 10,
+      "start": 37.08,
+      "end": 41.0,
+      "text": "Get ready for the application, let the process flow",
+      "words": [
+        {
+          "word": "Get",
+          "start": 37.08,
+          "end": 37.72,
+          "probability": 0.986
+        },
+        {
+          "word": "ready",
+          "start": 37.72,
+          "end": 38.16,
+          "probability": 0.999
+        },
+        {
+          "word": "for",
+          "start": 38.16,
+          "end": 38.46,
+          "probability": 0.999
+        },
+        {
+          "word": "the",
+          "start": 38.46,
+          "end": 38.76,
+          "probability": 0.997
+        },
+        {
+          "word": "application,",
+          "start": 38.76,
+          "end": 39.58,
+          "probability": 0.998
+        },
+        {
+          "word": "let",
+          "start": 39.6,
+          "end": 39.98,
+          "probability": 0.99
+        },
+        {
+          "word": "the",
+          "start": 39.98,
+          "end": 40.22,
+          "probability": 0.999
+        },
+        {
+          "word": "process",
+          "start": 40.22,
+          "end": 40.66,
+          "probability": 0.999
+        },
+        {
+          "word": "flow",
+          "start": 40.66,
+          "end": 41.0,
+          "probability": 0.999
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 11,
+      "start": 41.0,
+      "end": 44.76,
+      "text": "You can do it step by step and make your dream come true",
+      "words": [
+        {
+          "word": "You",
+          "start": 41.0,
+          "end": 41.46,
+          "probability": 0.991
+        },
+        {
+          "word": "can",
+          "start": 41.46,
+          "end": 41.74,
+          "probability": 1.0
+        },
+        {
+          "word": "do",
+          "start": 41.74,
+          "end": 42.0,
+          "probability": 0.999
+        },
+        {
+          "word": "it",
+          "start": 42.0,
+          "end": 42.2,
+          "probability": 0.998
+        },
+        {
+          "word": "step",
+          "start": 42.2,
+          "end": 42.46,
+          "probability": 0.993
+        },
+        {
+          "word": "by",
+          "start": 42.46,
+          "end": 42.68,
+          "probability": 0.841
+        },
+        {
+          "word": "step",
+          "start": 42.68,
+          "end": 43.04,
+          "probability": 1.0
+        },
+        {
+          "word": "and",
+          "start": 43.04,
+          "end": 43.46,
+          "probability": 0.783
+        },
+        {
+          "word": "make",
+          "start": 43.46,
+          "end": 43.78,
+          "probability": 0.999
+        },
+        {
+          "word": "your",
+          "start": 43.78,
+          "end": 43.96,
+          "probability": 0.976
+        },
+        {
+          "word": "dream",
+          "start": 43.96,
+          "end": 44.24,
+          "probability": 0.995
+        },
+        {
+          "word": "come",
+          "start": 44.24,
+          "end": 44.52,
+          "probability": 1.0
+        },
+        {
+          "word": "true",
+          "start": 44.52,
+          "end": 44.76,
+          "probability": 1.0
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 12,
+      "start": 44.76,
+      "end": 48.86,
+      "text": "Let me guide you through the process, here is what we do",
+      "words": [
+        {
+          "word": "Let",
+          "start": 44.76,
+          "end": 45.48,
+          "probability": 0.992
+        },
+        {
+          "word": "me",
+          "start": 45.48,
+          "end": 45.7,
+          "probability": 1.0
+        },
+        {
+          "word": "guide",
+          "start": 45.7,
+          "end": 46.04,
+          "probability": 0.999
+        },
+        {
+          "word": "you",
+          "start": 46.04,
+          "end": 46.24,
+          "probability": 0.999
+        },
+        {
+          "word": "through",
+          "start": 46.24,
+          "end": 46.48,
+          "probability": 0.993
+        },
+        {
+          "word": "the",
+          "start": 46.48,
+          "end": 46.72,
+          "probability": 0.991
+        },
+        {
+          "word": "process,",
+          "start": 46.72,
+          "end": 47.18,
+          "probability": 1.0
+        },
+        {
+          "word": "here",
+          "start": 47.38,
+          "end": 47.58,
+          "probability": 0.996
+        },
+        {
+          "word": "is",
+          "start": 47.58,
+          "end": 47.76,
+          "probability": 0.982
+        },
+        {
+          "word": "what",
+          "start": 47.76,
+          "end": 48.04,
+          "probability": 1.0
+        },
+        {
+          "word": "we",
+          "start": 48.04,
+          "end": 48.36,
+          "probability": 1.0
+        },
+        {
+          "word": "do",
+          "start": 48.36,
+          "end": 48.86,
+          "probability": 0.999
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 13,
+      "start": 49.54,
+      "end": 52.92,
+      "text": "Study in Germany is the smart way to go",
+      "words": [
+        {
+          "word": "Study",
+          "start": 49.54,
+          "end": 50.18,
+          "probability": 0.861
+        },
+        {
+          "word": "in",
+          "start": 50.18,
+          "end": 50.58,
+          "probability": 0.968
+        },
+        {
+          "word": "Germany",
+          "start": 50.58,
+          "end": 51.04,
+          "probability": 0.998
+        },
+        {
+          "word": "is",
+          "start": 51.04,
+          "end": 51.54,
+          "probability": 0.991
+        },
+        {
+          "word": "the",
+          "start": 51.54,
+          "end": 51.7,
+          "probability": 0.949
+        },
+        {
+          "word": "smart",
+          "start": 51.7,
+          "end": 51.98,
+          "probability": 0.997
+        },
+        {
+          "word": "way",
+          "start": 51.98,
+          "end": 52.22,
+          "probability": 1.0
+        },
+        {
+          "word": "to",
+          "start": 52.22,
+          "end": 52.46,
+          "probability": 1.0
+        },
+        {
+          "word": "go",
+          "start": 52.46,
+          "end": 52.92,
+          "probability": 0.778
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 14,
+      "start": 52.92,
+      "end": 57.1,
+      "text": "Public universities where your future starts to grow",
+      "words": [
+        {
+          "word": "Public",
+          "start": 52.92,
+          "end": 53.94,
+          "probability": 0.902
+        },
+        {
+          "word": "universities",
+          "start": 53.94,
+          "end": 54.86,
+          "probability": 0.879
+        },
+        {
+          "word": "where",
+          "start": 54.86,
+          "end": 55.52,
+          "probability": 0.702
+        },
+        {
+          "word": "your",
+          "start": 55.52,
+          "end": 55.72,
+          "probability": 0.973
+        },
+        {
+          "word": "future",
+          "start": 55.72,
+          "end": 56.14,
+          "probability": 0.792
+        },
+        {
+          "word": "starts",
+          "start": 56.14,
+          "end": 56.58,
+          "probability": 0.6
+        },
+        {
+          "word": "to",
+          "start": 56.58,
+          "end": 56.76,
+          "probability": 0.971
+        },
+        {
+          "word": "grow",
+          "start": 56.76,
+          "end": 57.1,
+          "probability": 0.989
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 15,
+      "start": 57.1,
+      "end": 61.08,
+      "text": "Free education and a chance to shine so bright",
+      "words": [
+        {
+          "word": "Free",
+          "start": 57.1,
+          "end": 58.06,
+          "probability": 0.403
+        },
+        {
+          "word": "education",
+          "start": 58.06,
+          "end": 59.1,
+          "probability": 0.899
+        },
+        {
+          "word": "and",
+          "start": 59.1,
+          "end": 59.6,
+          "probability": 0.875
+        },
+        {
+          "word": "a",
+          "start": 59.6,
+          "end": 59.78,
+          "probability": 0.972
+        },
+        {
+          "word": "chance",
+          "start": 59.78,
+          "end": 60.02,
+          "probability": 0.994
+        },
+        {
+          "word": "to",
+          "start": 60.02,
+          "end": 60.22,
+          "probability": 0.997
+        },
+        {
+          "word": "shine",
+          "start": 60.22,
+          "end": 60.5,
+          "probability": 0.996
+        },
+        {
+          "word": "so",
+          "start": 60.5,
+          "end": 60.72,
+          "probability": 0.887
+        },
+        {
+          "word": "bright",
+          "start": 60.72,
+          "end": 61.08,
+          "probability": 0.996
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 16,
+      "start": 61.08,
+      "end": 65.08,
+      "text": "Take this journey with me, and step into the light",
+      "words": [
+        {
+          "word": "Take",
+          "start": 61.08,
+          "end": 61.48,
+          "probability": 0.625
+        },
+        {
+          "word": "this",
+          "start": 61.48,
+          "end": 61.8,
+          "probability": 0.994
+        },
+        {
+          "word": "journey",
+          "start": 61.8,
+          "end": 62.16,
+          "probability": 0.992
+        },
+        {
+          "word": "with",
+          "start": 62.16,
+          "end": 62.52,
+          "probability": 0.998
+        },
+        {
+          "word": "me,",
+          "start": 62.52,
+          "end": 62.86,
+          "probability": 1.0
+        },
+        {
+          "word": "and",
+          "start": 63.38,
+          "end": 63.44,
+          "probability": 0.943
+        },
+        {
+          "word": "step",
+          "start": 63.44,
+          "end": 63.84,
+          "probability": 0.992
+        },
+        {
+          "word": "into",
+          "start": 63.84,
+          "end": 64.24,
+          "probability": 0.991
+        },
+        {
+          "word": "the",
+          "start": 64.24,
+          "end": 64.48,
+          "probability": 0.996
+        },
+        {
+          "word": "light",
+          "start": 64.48,
+          "end": 65.08,
+          "probability": 0.961
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 17,
+      "start": 65.08,
+      "end": 68.92,
+      "text": "Study in Germany, it'll heal your soul",
+      "words": [
+        {
+          "word": "Study",
+          "start": 65.08,
+          "end": 66.12,
+          "probability": 0.809
+        },
+        {
+          "word": "in",
+          "start": 66.12,
+          "end": 66.56,
+          "probability": 0.882
+        },
+        {
+          "word": "Germany,",
+          "start": 66.56,
+          "end": 67.2,
+          "probability": 0.995
+        },
+        {
+          "word": "it'll",
+          "start": 67.48,
+          "end": 67.78,
+          "probability": 0.552
+        },
+        {
+          "word": "heal",
+          "start": 67.78,
+          "end": 68.1,
+          "probability": 0.444
+        },
+        {
+          "word": "your",
+          "start": 68.1,
+          "end": 68.44,
+          "probability": 0.593
+        },
+        {
+          "word": "soul",
+          "start": 68.44,
+          "end": 68.92,
+          "probability": 0.41
+        }
+      ],
+      "unclear": true
+    },
+    {
+      "id": 18,
+      "start": 68.92,
+      "end": 73.26,
+      "text": "Remake your heart is all across, so we'll do what's to grow",
+      "words": [
+        {
+          "word": "Remake",
+          "start": 68.92,
+          "end": 70.06,
+          "probability": 0.388
+        },
+        {
+          "word": "your",
+          "start": 70.06,
+          "end": 70.24,
+          "probability": 0.718
+        },
+        {
+          "word": "heart",
+          "start": 70.24,
+          "end": 70.6,
+          "probability": 0.946
+        },
+        {
+          "word": "is",
+          "start": 70.6,
+          "end": 70.8,
+          "probability": 0.248
+        },
+        {
+          "word": "all",
+          "start": 70.8,
+          "end": 71.1,
+          "probability": 0.887
+        },
+        {
+          "word": "across,",
+          "start": 71.1,
+          "end": 71.44,
+          "probability": 0.323
+        },
+        {
+          "word": "so",
+          "start": 71.58,
+          "end": 71.84,
+          "probability": 0.698
+        },
+        {
+          "word": "we'll",
+          "start": 71.84,
+          "end": 72.14,
+          "probability": 0.517
+        },
+        {
+          "word": "do",
+          "start": 72.14,
+          "end": 72.26,
+          "probability": 0.74
+        },
+        {
+          "word": "what's",
+          "start": 72.26,
+          "end": 72.6,
+          "probability": 0.913
+        },
+        {
+          "word": "to",
+          "start": 72.6,
+          "end": 72.74,
+          "probability": 0.932
+        },
+        {
+          "word": "grow",
+          "start": 72.74,
+          "end": 73.26,
+          "probability": 0.531
+        }
+      ],
+      "unclear": true
+    },
+    {
+      "id": 19,
+      "start": 74.22,
+      "end": 77.86,
+      "text": "Public university, where these are stars to grow",
+      "words": [
+        {
+          "word": "Public",
+          "start": 74.22,
+          "end": 74.9,
+          "probability": 0.96
+        },
+        {
+          "word": "university,",
+          "start": 74.9,
+          "end": 75.58,
+          "probability": 0.511
+        },
+        {
+          "word": "where",
+          "start": 76.0,
+          "end": 76.34,
+          "probability": 0.383
+        },
+        {
+          "word": "these",
+          "start": 76.34,
+          "end": 76.6,
+          "probability": 0.617
+        },
+        {
+          "word": "are",
+          "start": 76.6,
+          "end": 76.76,
+          "probability": 0.973
+        },
+        {
+          "word": "stars",
+          "start": 76.76,
+          "end": 77.14,
+          "probability": 0.716
+        },
+        {
+          "word": "to",
+          "start": 77.14,
+          "end": 77.46,
+          "probability": 0.988
+        },
+        {
+          "word": "grow",
+          "start": 77.46,
+          "end": 77.86,
+          "probability": 0.902
+        }
+      ],
+      "unclear": true
+    },
+    {
+      "id": 20,
+      "start": 81.16,
+      "end": 85.02,
+      "text": "Apply via uni-assist, or directly to the school",
+      "words": [
+        {
+          "word": "Apply",
+          "start": 81.16,
+          "end": 81.84,
+          "probability": 0.865
+        },
+        {
+          "word": "via",
+          "start": 81.84,
+          "end": 82.26,
+          "probability": 0.113
+        },
+        {
+          "word": "uni-assist,",
+          "start": 82.26,
+          "end": 83.22,
+          "probability": 0.822
+        },
+        {
+          "word": "or",
+          "start": 83.34,
+          "end": 83.5,
+          "probability": 0.743
+        },
+        {
+          "word": "directly",
+          "start": 83.5,
+          "end": 84.1,
+          "probability": 0.989
+        },
+        {
+          "word": "to",
+          "start": 84.1,
+          "end": 84.46,
+          "probability": 0.994
+        },
+        {
+          "word": "the",
+          "start": 84.46,
+          "end": 84.66,
+          "probability": 0.992
+        },
+        {
+          "word": "school",
+          "start": 84.66,
+          "end": 85.02,
+          "probability": 0.995
+        }
+      ],
+      "corrected": true,
+      "unclear": false
+    },
+    {
+      "id": 21,
+      "start": 85.02,
+      "end": 88.8,
+      "text": "Follow every guideline and keep your focus cool",
+      "words": [
+        {
+          "word": "Follow",
+          "start": 85.02,
+          "end": 85.9,
+          "probability": 0.79
+        },
+        {
+          "word": "every",
+          "start": 85.9,
+          "end": 86.42,
+          "probability": 0.995
+        },
+        {
+          "word": "guideline",
+          "start": 86.42,
+          "end": 87.02,
+          "probability": 0.99
+        },
+        {
+          "word": "and",
+          "start": 87.02,
+          "end": 87.56,
+          "probability": 0.372
+        },
+        {
+          "word": "keep",
+          "start": 87.56,
+          "end": 87.76,
+          "probability": 0.993
+        },
+        {
+          "word": "your",
+          "start": 87.76,
+          "end": 87.96,
+          "probability": 0.992
+        },
+        {
+          "word": "focus",
+          "start": 87.96,
+          "end": 88.38,
+          "probability": 0.998
+        },
+        {
+          "word": "cool",
+          "start": 88.38,
+          "end": 88.8,
+          "probability": 0.998
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 22,
+      "start": 88.8,
+      "end": 92.84,
+      "text": "Then comes the blocked account for your financial proof",
+      "words": [
+        {
+          "word": "Then",
+          "start": 88.8,
+          "end": 89.74,
+          "probability": 0.69
+        },
+        {
+          "word": "comes",
+          "start": 89.74,
+          "end": 90.3,
+          "probability": 0.987
+        },
+        {
+          "word": "the",
+          "start": 90.3,
+          "end": 90.48,
+          "probability": 0.948
+        },
+        {
+          "word": "blocked",
+          "start": 90.48,
+          "end": 90.78,
+          "probability": 0.967
+        },
+        {
+          "word": "account",
+          "start": 90.78,
+          "end": 91.12,
+          "probability": 0.998
+        },
+        {
+          "word": "for",
+          "start": 91.12,
+          "end": 91.46,
+          "probability": 0.983
+        },
+        {
+          "word": "your",
+          "start": 91.46,
+          "end": 91.72,
+          "probability": 0.993
+        },
+        {
+          "word": "financial",
+          "start": 91.72,
+          "end": 92.34,
+          "probability": 0.99
+        },
+        {
+          "word": "proof",
+          "start": 92.34,
+          "end": 92.84,
+          "probability": 0.992
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 23,
+      "start": 92.84,
+      "end": 96.66,
+      "text": "Get the money ready and you will never miss a move",
+      "words": [
+        {
+          "word": "Get",
+          "start": 92.84,
+          "end": 93.22,
+          "probability": 0.967
+        },
+        {
+          "word": "the",
+          "start": 93.22,
+          "end": 93.48,
+          "probability": 0.988
+        },
+        {
+          "word": "money",
+          "start": 93.48,
+          "end": 93.9,
+          "probability": 0.999
+        },
+        {
+          "word": "ready",
+          "start": 93.9,
+          "end": 94.38,
+          "probability": 0.998
+        },
+        {
+          "word": "and",
+          "start": 94.38,
+          "end": 94.74,
+          "probability": 0.806
+        },
+        {
+          "word": "you",
+          "start": 94.74,
+          "end": 94.98,
+          "probability": 0.996
+        },
+        {
+          "word": "will",
+          "start": 94.98,
+          "end": 95.24,
+          "probability": 0.969
+        },
+        {
+          "word": "never",
+          "start": 95.24,
+          "end": 95.56,
+          "probability": 0.998
+        },
+        {
+          "word": "miss",
+          "start": 95.56,
+          "end": 96.04,
+          "probability": 0.999
+        },
+        {
+          "word": "a",
+          "start": 96.04,
+          "end": 96.22,
+          "probability": 0.994
+        },
+        {
+          "word": "move",
+          "start": 96.22,
+          "end": 96.66,
+          "probability": 0.997
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 24,
+      "start": 96.66,
+      "end": 100.78,
+      "text": "The student visa is the final golden key",
+      "words": [
+        {
+          "word": "The",
+          "start": 96.66,
+          "end": 97.78,
+          "probability": 0.905
+        },
+        {
+          "word": "student",
+          "start": 97.78,
+          "end": 98.4,
+          "probability": 0.91
+        },
+        {
+          "word": "visa",
+          "start": 98.4,
+          "end": 98.86,
+          "probability": 0.964
+        },
+        {
+          "word": "is",
+          "start": 98.86,
+          "end": 99.28,
+          "probability": 0.998
+        },
+        {
+          "word": "the",
+          "start": 99.28,
+          "end": 99.46,
+          "probability": 0.997
+        },
+        {
+          "word": "final",
+          "start": 99.46,
+          "end": 99.9,
+          "probability": 0.994
+        },
+        {
+          "word": "golden",
+          "start": 99.9,
+          "end": 100.38,
+          "probability": 0.946
+        },
+        {
+          "word": "key",
+          "start": 100.38,
+          "end": 100.78,
+          "probability": 0.995
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 25,
+      "start": 100.78,
+      "end": 104.82,
+      "text": "Gather your documents and apply and soon you will be free",
+      "words": [
+        {
+          "word": "Gather",
+          "start": 100.78,
+          "end": 101.3,
+          "probability": 0.932
+        },
+        {
+          "word": "your",
+          "start": 101.3,
+          "end": 101.7,
+          "probability": 0.993
+        },
+        {
+          "word": "documents",
+          "start": 101.7,
+          "end": 102.46,
+          "probability": 0.996
+        },
+        {
+          "word": "and",
+          "start": 102.46,
+          "end": 102.84,
+          "probability": 0.995
+        },
+        {
+          "word": "apply",
+          "start": 102.84,
+          "end": 103.3,
+          "probability": 0.997
+        },
+        {
+          "word": "and",
+          "start": 103.3,
+          "end": 103.48,
+          "probability": 0.867
+        },
+        {
+          "word": "soon",
+          "start": 103.48,
+          "end": 103.72,
+          "probability": 0.99
+        },
+        {
+          "word": "you",
+          "start": 103.72,
+          "end": 103.98,
+          "probability": 0.994
+        },
+        {
+          "word": "will",
+          "start": 103.98,
+          "end": 104.24,
+          "probability": 0.99
+        },
+        {
+          "word": "be",
+          "start": 104.24,
+          "end": 104.44,
+          "probability": 0.999
+        },
+        {
+          "word": "free",
+          "start": 104.44,
+          "end": 104.82,
+          "probability": 0.996
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 26,
+      "start": 104.82,
+      "end": 108.62,
+      "text": "To walk the historic streets and learn so many things",
+      "words": [
+        {
+          "word": "To",
+          "start": 104.82,
+          "end": 105.44,
+          "probability": 0.649
+        },
+        {
+          "word": "walk",
+          "start": 105.44,
+          "end": 105.78,
+          "probability": 0.997
+        },
+        {
+          "word": "the",
+          "start": 105.78,
+          "end": 106.0,
+          "probability": 0.989
+        },
+        {
+          "word": "historic",
+          "start": 106.0,
+          "end": 106.56,
+          "probability": 0.998
+        },
+        {
+          "word": "streets",
+          "start": 106.56,
+          "end": 107.06,
+          "probability": 0.998
+        },
+        {
+          "word": "and",
+          "start": 107.06,
+          "end": 107.24,
+          "probability": 0.99
+        },
+        {
+          "word": "learn",
+          "start": 107.24,
+          "end": 107.48,
+          "probability": 0.998
+        },
+        {
+          "word": "so",
+          "start": 107.48,
+          "end": 107.7,
+          "probability": 0.997
+        },
+        {
+          "word": "many",
+          "start": 107.7,
+          "end": 108.12,
+          "probability": 1.0
+        },
+        {
+          "word": "things",
+          "start": 108.12,
+          "end": 108.62,
+          "probability": 1.0
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 27,
+      "start": 108.62,
+      "end": 113.28,
+      "text": "Let us see the incredible future that this journey brings",
+      "words": [
+        {
+          "word": "Let",
+          "start": 108.62,
+          "end": 109.0,
+          "probability": 0.979
+        },
+        {
+          "word": "us",
+          "start": 109.0,
+          "end": 109.24,
+          "probability": 0.994
+        },
+        {
+          "word": "see",
+          "start": 109.24,
+          "end": 109.48,
+          "probability": 0.998
+        },
+        {
+          "word": "the",
+          "start": 109.48,
+          "end": 109.78,
+          "probability": 0.998
+        },
+        {
+          "word": "incredible",
+          "start": 109.78,
+          "end": 110.34,
+          "probability": 0.997
+        },
+        {
+          "word": "future",
+          "start": 110.34,
+          "end": 110.86,
+          "probability": 0.999
+        },
+        {
+          "word": "that",
+          "start": 110.86,
+          "end": 111.22,
+          "probability": 0.994
+        },
+        {
+          "word": "this",
+          "start": 111.22,
+          "end": 111.52,
+          "probability": 0.998
+        },
+        {
+          "word": "journey",
+          "start": 111.52,
+          "end": 112.0,
+          "probability": 0.996
+        },
+        {
+          "word": "brings",
+          "start": 112.0,
+          "end": 113.28,
+          "probability": 0.998
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 28,
+      "start": 129.62,
+      "end": 132.98,
+      "text": "Studying in Germany is the smart way to go",
+      "words": [
+        {
+          "word": "Studying",
+          "start": 129.62,
+          "end": 130.28,
+          "probability": 0.687
+        },
+        {
+          "word": "in",
+          "start": 130.28,
+          "end": 130.58,
+          "probability": 0.983
+        },
+        {
+          "word": "Germany",
+          "start": 130.58,
+          "end": 131.12,
+          "probability": 0.995
+        },
+        {
+          "word": "is",
+          "start": 131.12,
+          "end": 131.52,
+          "probability": 0.941
+        },
+        {
+          "word": "the",
+          "start": 131.52,
+          "end": 131.7,
+          "probability": 0.953
+        },
+        {
+          "word": "smart",
+          "start": 131.7,
+          "end": 131.98,
+          "probability": 0.988
+        },
+        {
+          "word": "way",
+          "start": 131.98,
+          "end": 132.22,
+          "probability": 0.996
+        },
+        {
+          "word": "to",
+          "start": 132.22,
+          "end": 132.46,
+          "probability": 0.999
+        },
+        {
+          "word": "go",
+          "start": 132.46,
+          "end": 132.98,
+          "probability": 0.984
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 29,
+      "start": 132.98,
+      "end": 137.1,
+      "text": "Public universities where your future starts to grow",
+      "words": [
+        {
+          "word": "Public",
+          "start": 132.98,
+          "end": 133.92,
+          "probability": 0.849
+        },
+        {
+          "word": "universities",
+          "start": 133.92,
+          "end": 135.12,
+          "probability": 0.833
+        },
+        {
+          "word": "where",
+          "start": 135.12,
+          "end": 135.52,
+          "probability": 0.521
+        },
+        {
+          "word": "your",
+          "start": 135.52,
+          "end": 135.82,
+          "probability": 0.89
+        },
+        {
+          "word": "future",
+          "start": 135.82,
+          "end": 136.14,
+          "probability": 0.995
+        },
+        {
+          "word": "starts",
+          "start": 136.14,
+          "end": 136.54,
+          "probability": 0.962
+        },
+        {
+          "word": "to",
+          "start": 136.54,
+          "end": 136.74,
+          "probability": 0.999
+        },
+        {
+          "word": "grow",
+          "start": 136.74,
+          "end": 137.1,
+          "probability": 0.997
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 30,
+      "start": 137.1,
+      "end": 141.08,
+      "text": "Free education and a chance to shine so bright",
+      "words": [
+        {
+          "word": "Free",
+          "start": 137.1,
+          "end": 138.06,
+          "probability": 0.947
+        },
+        {
+          "word": "education",
+          "start": 138.06,
+          "end": 139.1,
+          "probability": 0.941
+        },
+        {
+          "word": "and",
+          "start": 139.1,
+          "end": 139.62,
+          "probability": 0.812
+        },
+        {
+          "word": "a",
+          "start": 139.62,
+          "end": 139.76,
+          "probability": 0.977
+        },
+        {
+          "word": "chance",
+          "start": 139.76,
+          "end": 140.06,
+          "probability": 0.991
+        },
+        {
+          "word": "to",
+          "start": 140.06,
+          "end": 140.22,
+          "probability": 0.995
+        },
+        {
+          "word": "shine",
+          "start": 140.22,
+          "end": 140.5,
+          "probability": 0.999
+        },
+        {
+          "word": "so",
+          "start": 140.5,
+          "end": 140.74,
+          "probability": 0.992
+        },
+        {
+          "word": "bright",
+          "start": 140.74,
+          "end": 141.08,
+          "probability": 0.995
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 31,
+      "start": 141.08,
+      "end": 145.22,
+      "text": "Take this journey with me, and step into the light",
+      "words": [
+        {
+          "word": "Take",
+          "start": 141.08,
+          "end": 141.5,
+          "probability": 0.703
+        },
+        {
+          "word": "this",
+          "start": 141.5,
+          "end": 141.76,
+          "probability": 0.986
+        },
+        {
+          "word": "journey",
+          "start": 141.76,
+          "end": 142.16,
+          "probability": 0.984
+        },
+        {
+          "word": "with",
+          "start": 142.16,
+          "end": 142.54,
+          "probability": 0.997
+        },
+        {
+          "word": "me,",
+          "start": 142.54,
+          "end": 142.84,
+          "probability": 0.999
+        },
+        {
+          "word": "and",
+          "start": 142.96,
+          "end": 143.48,
+          "probability": 0.875
+        },
+        {
+          "word": "step",
+          "start": 143.48,
+          "end": 143.78,
+          "probability": 0.99
+        },
+        {
+          "word": "into",
+          "start": 143.78,
+          "end": 144.22,
+          "probability": 0.991
+        },
+        {
+          "word": "the",
+          "start": 144.22,
+          "end": 144.46,
+          "probability": 0.997
+        },
+        {
+          "word": "light",
+          "start": 144.46,
+          "end": 145.22,
+          "probability": 0.949
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 32,
+      "start": 145.22,
+      "end": 148.76,
+      "text": "Study in Germany is the smart way to go",
+      "words": [
+        {
+          "word": "Study",
+          "start": 145.22,
+          "end": 146.14,
+          "probability": 0.359
+        },
+        {
+          "word": "in",
+          "start": 146.14,
+          "end": 146.58,
+          "probability": 0.963
+        },
+        {
+          "word": "Germany",
+          "start": 146.58,
+          "end": 146.98,
+          "probability": 0.937
+        },
+        {
+          "word": "is",
+          "start": 146.98,
+          "end": 147.56,
+          "probability": 0.93
+        },
+        {
+          "word": "the",
+          "start": 147.56,
+          "end": 147.7,
+          "probability": 0.732
+        },
+        {
+          "word": "smart",
+          "start": 147.7,
+          "end": 148.0,
+          "probability": 0.979
+        },
+        {
+          "word": "way",
+          "start": 148.0,
+          "end": 148.24,
+          "probability": 0.998
+        },
+        {
+          "word": "to",
+          "start": 148.24,
+          "end": 148.46,
+          "probability": 0.997
+        },
+        {
+          "word": "go",
+          "start": 148.46,
+          "end": 148.76,
+          "probability": 0.994
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 33,
+      "start": 148.76,
+      "end": 153.36,
+      "text": "Public universities, where your future starts to grow",
+      "words": [
+        {
+          "word": "Public",
+          "start": 148.76,
+          "end": 149.92,
+          "probability": 0.873
+        },
+        {
+          "word": "universities,",
+          "start": 149.92,
+          "end": 150.9,
+          "probability": 0.804
+        },
+        {
+          "word": "where",
+          "start": 151.38,
+          "end": 151.48,
+          "probability": 0.986
+        },
+        {
+          "word": "your",
+          "start": 151.48,
+          "end": 151.72,
+          "probability": 0.949
+        },
+        {
+          "word": "future",
+          "start": 151.72,
+          "end": 152.14,
+          "probability": 0.704
+        },
+        {
+          "word": "starts",
+          "start": 152.14,
+          "end": 152.48,
+          "probability": 0.325
+        },
+        {
+          "word": "to",
+          "start": 152.48,
+          "end": 152.96,
+          "probability": 0.999
+        },
+        {
+          "word": "grow",
+          "start": 152.96,
+          "end": 153.36,
+          "probability": 0.977
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 34,
+      "start": 153.36,
+      "end": 158.08,
+      "text": "And close into a meeting, so I'm not going with you",
+      "words": [
+        {
+          "word": "And",
+          "start": 153.36,
+          "end": 154.22,
+          "probability": 0.155
+        },
+        {
+          "word": "close",
+          "start": 154.22,
+          "end": 154.6,
+          "probability": 0.222
+        },
+        {
+          "word": "into",
+          "start": 154.6,
+          "end": 154.88,
+          "probability": 0.87
+        },
+        {
+          "word": "a",
+          "start": 154.88,
+          "end": 155.36,
+          "probability": 0.275
+        },
+        {
+          "word": "meeting,",
+          "start": 155.36,
+          "end": 155.9,
+          "probability": 0.293
+        },
+        {
+          "word": "so",
+          "start": 155.9,
+          "end": 156.52,
+          "probability": 0.348
+        },
+        {
+          "word": "I'm",
+          "start": 156.52,
+          "end": 156.76,
+          "probability": 0.396
+        },
+        {
+          "word": "not",
+          "start": 156.76,
+          "end": 157.04,
+          "probability": 0.436
+        },
+        {
+          "word": "going",
+          "start": 157.04,
+          "end": 157.38,
+          "probability": 0.286
+        },
+        {
+          "word": "with",
+          "start": 157.38,
+          "end": 157.82,
+          "probability": 0.448
+        },
+        {
+          "word": "you",
+          "start": 157.82,
+          "end": 158.08,
+          "probability": 0.98
+        }
+      ],
+      "unclear": true
+    },
+    {
+      "id": 35,
+      "start": 158.08,
+      "end": 164.84,
+      "text": "And that's the whole process laid out just for you",
+      "words": [
+        {
+          "word": "And",
+          "start": 158.08,
+          "end": 159.5,
+          "probability": 0.729
+        },
+        {
+          "word": "that's",
+          "start": 159.5,
+          "end": 162.32,
+          "probability": 0.993
+        },
+        {
+          "word": "the",
+          "start": 162.32,
+          "end": 162.46,
+          "probability": 0.996
+        },
+        {
+          "word": "whole",
+          "start": 162.46,
+          "end": 162.76,
+          "probability": 0.998
+        },
+        {
+          "word": "process",
+          "start": 162.76,
+          "end": 163.34,
+          "probability": 0.999
+        },
+        {
+          "word": "laid",
+          "start": 163.34,
+          "end": 163.72,
+          "probability": 0.786
+        },
+        {
+          "word": "out",
+          "start": 163.72,
+          "end": 163.98,
+          "probability": 0.999
+        },
+        {
+          "word": "just",
+          "start": 163.98,
+          "end": 164.2,
+          "probability": 0.993
+        },
+        {
+          "word": "for",
+          "start": 164.2,
+          "end": 164.46,
+          "probability": 0.998
+        },
+        {
+          "word": "you",
+          "start": 164.46,
+          "end": 164.84,
+          "probability": 0.999
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 36,
+      "start": 164.84,
+      "end": 169.02,
+      "text": "Germany is calling and your dreams are coming true",
+      "words": [
+        {
+          "word": "Germany",
+          "start": 164.84,
+          "end": 166.14,
+          "probability": 0.943
+        },
+        {
+          "word": "is",
+          "start": 166.14,
+          "end": 166.5,
+          "probability": 0.989
+        },
+        {
+          "word": "calling",
+          "start": 166.5,
+          "end": 166.9,
+          "probability": 0.973
+        },
+        {
+          "word": "and",
+          "start": 166.9,
+          "end": 167.32,
+          "probability": 0.807
+        },
+        {
+          "word": "your",
+          "start": 167.32,
+          "end": 167.52,
+          "probability": 0.981
+        },
+        {
+          "word": "dreams",
+          "start": 167.52,
+          "end": 167.98,
+          "probability": 0.997
+        },
+        {
+          "word": "are",
+          "start": 167.98,
+          "end": 168.22,
+          "probability": 0.998
+        },
+        {
+          "word": "coming",
+          "start": 168.22,
+          "end": 168.62,
+          "probability": 0.994
+        },
+        {
+          "word": "true",
+          "start": 168.62,
+          "end": 169.02,
+          "probability": 0.996
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 37,
+      "start": 169.6,
+      "end": 173.26,
+      "text": "Good luck on your journey, and let me know how you do",
+      "words": [
+        {
+          "word": "Good",
+          "start": 169.6,
+          "end": 170.12,
+          "probability": 0.776
+        },
+        {
+          "word": "luck",
+          "start": 170.12,
+          "end": 170.36,
+          "probability": 0.991
+        },
+        {
+          "word": "on",
+          "start": 170.36,
+          "end": 170.5,
+          "probability": 0.996
+        },
+        {
+          "word": "your",
+          "start": 170.5,
+          "end": 170.62,
+          "probability": 0.989
+        },
+        {
+          "word": "journey,",
+          "start": 170.62,
+          "end": 171.02,
+          "probability": 0.992
+        },
+        {
+          "word": "and",
+          "start": 171.4,
+          "end": 171.48,
+          "probability": 0.381
+        },
+        {
+          "word": "let",
+          "start": 171.48,
+          "end": 171.74,
+          "probability": 0.994
+        },
+        {
+          "word": "me",
+          "start": 171.74,
+          "end": 171.92,
+          "probability": 0.999
+        },
+        {
+          "word": "know",
+          "start": 171.92,
+          "end": 172.22,
+          "probability": 0.999
+        },
+        {
+          "word": "how",
+          "start": 172.22,
+          "end": 172.58,
+          "probability": 0.994
+        },
+        {
+          "word": "you",
+          "start": 172.58,
+          "end": 172.86,
+          "probability": 0.993
+        },
+        {
+          "word": "do",
+          "start": 172.86,
+          "end": 173.26,
+          "probability": 0.994
+        }
+      ],
+      "unclear": false
+    },
+    {
+      "id": 38,
+      "start": 173.26,
+      "end": 176.78,
+      "text": "See you in Germany, choose, and I'll be there too",
+      "words": [
+        {
+          "word": "See",
+          "start": 173.26,
+          "end": 174.18,
+          "probability": 0.736
+        },
+        {
+          "word": "you",
+          "start": 174.18,
+          "end": 174.38,
+          "probability": 0.998
+        },
+        {
+          "word": "in",
+          "start": 174.38,
+          "end": 174.52,
+          "probability": 0.984
+        },
+        {
+          "word": "Germany,",
+          "start": 174.52,
+          "end": 174.88,
+          "probability": 0.975
+        },
+        {
+          "word": "choose,",
+          "start": 175.1,
+          "end": 175.3,
+          "probability": 0.283
+        },
+        {
+          "word": "and",
+          "start": 175.68,
+          "end": 175.94,
+          "probability": 0.985
+        },
+        {
+          "word": "I'll",
+          "start": 175.94,
+          "end": 176.16,
+          "probability": 0.995
+        },
+        {
+          "word": "be",
+          "start": 176.16,
+          "end": 176.3,
+          "probability": 1.0
+        },
+        {
+          "word": "there",
+          "start": 176.3,
+          "end": 176.5,
+          "probability": 0.999
+        },
+        {
+          "word": "too",
+          "start": 176.5,
+          "end": 176.78,
+          "probability": 0.896
+        }
+      ],
+      "unclear": true
+    }
+  ],
+  "note": "Corrected Whisper transcript. Segments marked unclear were not reliably heard and should be checked against the real lyrics."
+}

@@ -1,0 +1,125 @@
+{
+  "id": "kavi",
+  "name": "Kavi",
+  "role": "Lead (sings as the Narrator)",
+  "canvas": [
+    600,
+    1000
+  ],
+  "groundY": 960,
+  "heightPx": 760,
+  "layers": [
+    {
+      "name": "shadow",
+      "group": "body",
+      "file": "shadow.svg"
+    },
+    {
+      "name": "body",
+      "group": "body",
+      "file": "body.svg"
+    },
+    {
+      "name": "head",
+      "group": "head",
+      "file": "head.svg"
+    },
+    {
+      "name": "expression",
+      "group": "head",
+      "file": "expressions/<expression>.svg"
+    },
+    {
+      "name": "mouth",
+      "group": "head",
+      "file": "mouths/<mouth>.svg"
+    },
+    {
+      "name": "hair",
+      "group": "head",
+      "file": "hair.svg"
+    },
+    {
+      "name": "accessory-head",
+      "group": "head",
+      "file": "accessory-head.svg"
+    },
+    {
+      "name": "arm-left",
+      "group": "arm-left",
+      "file": "arm-left.svg"
+    },
+    {
+      "name": "arm-right",
+      "group": "arm-right",
+      "file": "arm-right.svg"
+    }
+  ],
+  "pivots": {
+    "head": [
+      300,
+      458.4
+    ],
+    "arm-left": [
+      213.4,
+      490.4
+    ],
+    "arm-right": [
+      386.6,
+      490.4
+    ],
+    "body": [
+      300,
+      960
+    ]
+  },
+  "hands": {
+    "left": [
+      173.0,
+      745.6
+    ],
+    "right": [
+      427.0,
+      745.6
+    ]
+  },
+  "armRestAngleDeg": 9,
+  "mouthCenter": [
+    300,
+    401.6
+  ],
+  "eyes": {
+    "left": [
+      244.2,
+      329.2
+    ],
+    "right": [
+      355.8,
+      329.2
+    ],
+    "rx": 22.0,
+    "ry": 28.0
+  },
+  "skin": "#C68A5E",
+  "expressions": [
+    "neutral",
+    "happy",
+    "confused",
+    "thinking",
+    "shouting",
+    "disagreeing"
+  ],
+  "mouths": {
+    "rest": "M, B, P and silence",
+    "smile": "closed smile, resting happy",
+    "ee": "E, I, S, T, D, N, K, G, Y",
+    "aa": "A, H, loud or sung vowels",
+    "oo": "O, U, W, Q",
+    "ff": "F, V"
+  },
+  "default": {
+    "expression": "happy",
+    "mouth": "smile"
+  },
+  "notes": "All files share this canvas, so stack them in 'layers' order. Rotate a group around its pivot: head group (hair-back, head, expression, mouth, hair, accessory-head) around pivots.head; each arm around its shoulder pivot."
+}

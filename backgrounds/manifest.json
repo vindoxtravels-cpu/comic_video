@@ -1,0 +1,196 @@
+{
+  "size": [
+    2400,
+    1080
+  ],
+  "frame": [
+    1920,
+    1080
+  ],
+  "frameOffsetX": 240,
+  "groundY": 860,
+  "feetY": 1010,
+  "parallax": {
+    "far": 0.25,
+    "mid": 0.5,
+    "near": 0.8
+  },
+  "slots": "Stack far, mid, near, then actors. Put actors that stand behind furniture (Otto behind the counter, Mira behind the train windows) between far and mid or between mid and near.",
+  "locations": {
+    "canal-street": {
+      "label": "Canal-side street, morning",
+      "mode": "day",
+      "files": [
+        "far.svg",
+        "mid.svg",
+        "near.svg"
+      ]
+    },
+    "study-room": {
+      "label": "Friend's room with a desk",
+      "mode": "day",
+      "files": [
+        "far.svg",
+        "mid.svg",
+        "near-documents.svg",
+        "near.svg"
+      ]
+    },
+    "classroom": {
+      "label": "Language school classroom",
+      "mode": "day",
+      "files": [
+        "far.svg",
+        "mid.svg",
+        "near.svg"
+      ]
+    },
+    "courtyard": {
+      "label": "University courtyard",
+      "mode": "day",
+      "files": [
+        "far-golden.svg",
+        "far.svg",
+        "mid.svg",
+        "near.svg"
+      ]
+    },
+    "office-counter": {
+      "label": "Bank or visa office counter",
+      "mode": "day",
+      "files": [
+        "far-visa.svg",
+        "far.svg",
+        "mid.svg",
+        "near.svg"
+      ]
+    },
+    "old-town": {
+      "label": "Historic old-town square",
+      "mode": "day",
+      "files": [
+        "far.svg",
+        "mid.svg",
+        "near.svg"
+      ]
+    },
+    "countryside-train": {
+      "label": "Train through the countryside",
+      "mode": "day",
+      "files": [
+        "far.svg",
+        "mid.svg",
+        "near.svg"
+      ]
+    },
+    "airport": {
+      "label": "Airport arrivals hall",
+      "mode": "day",
+      "files": [
+        "far.svg",
+        "mid.svg",
+        "near.svg"
+      ]
+    },
+    "night-market": {
+      "label": "Night market with lantern strings",
+      "mode": "night",
+      "files": [
+        "far.svg",
+        "mid.svg",
+        "near.svg"
+      ]
+    },
+    "rooftop": {
+      "label": "Rooftop at dusk",
+      "mode": "night",
+      "files": [
+        "far.svg",
+        "mid.svg",
+        "near-checklist.svg",
+        "near.svg"
+      ]
+    }
+  },
+  "scenes": {
+    "1": {
+      "location": "canal-street"
+    },
+    "2": {
+      "location": "canal-street"
+    },
+    "3": {
+      "location": "study-room"
+    },
+    "4": {
+      "location": "classroom"
+    },
+    "5": {
+      "location": "study-room",
+      "near": "near-documents"
+    },
+    "6": {
+      "location": "study-room",
+      "near": "near-documents"
+    },
+    "7": {
+      "location": "courtyard"
+    },
+    "8": {
+      "location": "courtyard"
+    },
+    "9": {
+      "location": "courtyard",
+      "far": "far-golden",
+      "tint": "golden"
+    },
+    "10": {
+      "location": "courtyard",
+      "far": "far-golden",
+      "tint": "golden"
+    },
+    "11": {
+      "location": "study-room",
+      "cameraZoom": 1.6,
+      "cameraFocus": [
+        1705,
+        580
+      ]
+    },
+    "12": {
+      "location": "office-counter"
+    },
+    "13": {
+      "location": "office-counter",
+      "far": "far-visa"
+    },
+    "14": {
+      "location": "old-town"
+    },
+    "15": {
+      "location": "countryside-train"
+    },
+    "16": {
+      "location": "airport"
+    },
+    "17": {
+      "location": "night-market"
+    },
+    "18": {
+      "location": "night-market"
+    },
+    "19": {
+      "location": "night-market"
+    },
+    "20": {
+      "location": "rooftop",
+      "near": "near-checklist"
+    },
+    "21": {
+      "location": "rooftop"
+    },
+    "22": {
+      "location": "airport"
+    }
+  }
+}
